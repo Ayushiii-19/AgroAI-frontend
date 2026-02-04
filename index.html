@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AgroAI - Smart Crop Disease Detection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    🌾 <span>AgroAI</span>
+  </div>
+  <p>AI-Powered Crop Disease Detection & Treatment System</p>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h2>Upload Crop Image</h2>
+
+    <form id="uploadForm">
+      <input type="file" id="fileInput" accept="image/*" required>
+      <button type="submit">🔍 Predict Disease</button>
+    </form>
+
+    <div class="preview">
+      <img id="previewImage" src="" alt="">
+    </div>
+
+    <div id="result"></div>
+
+    <div id="treatment" class="treatment-box"></div>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 AgroAI | Built with AI & ❤️ for Farmers</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
